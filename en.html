@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Miryeong Kim | Curriculum Vitae</title>
+  <link rel="alternate" hreflang="ko" href="index.html">
+  <style>
+:root {
+  color-scheme: light;
+  --ink: #172025;
+  --muted: #4b555d;
+  --accent: #174453;
+  --page: #fff;
+  --background: #f0f2f3;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--background);
+  font: 16px/1.43 Georgia, "Times New Roman", "Noto Serif KR", "Malgun Gothic", serif;
+}
+a { color: var(--accent); text-underline-offset: 0.18em; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+main {
+  width: min(100% - 40px, 900px);
+  padding: 46px 60px 34px;
+  margin: 32px auto;
+  background: var(--page);
+  box-shadow: 0 1px 4px #17202518;
+}
+header { position: relative; margin-bottom: 24px; }
+h1 { font-size: clamp(1.9rem, 5vw, 3rem); line-height: 1.15; margin: 0 0 4px; }
+h2, .date, .controls, footer {
+  font-family: system-ui, "Malgun Gothic", sans-serif;
+}
+h2 {
+  font-size: 0.92rem;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.045em;
+  margin: 0 0 8px;
+  border-bottom: 1px solid var(--accent);
+  padding-bottom: 2px;
+}
+p { margin: 0; }
+:lang(ko) { word-break: keep-all; }
+h3, p, li, dd, .contact a { overflow-wrap: anywhere; }
+.contact { display: flex; gap: 6px 14px; flex-wrap: wrap; margin-top: 4px; font-size: 0.89rem; }
+.controls { display: flex; align-items: center; gap: 8px 14px; flex-wrap: wrap; margin-top: 12px; font-size: 0.84rem; }
+button {
+  padding: 0;
+  border: 0;
+  color: var(--accent);
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+section { margin-bottom: 18px; }
+article { margin: 0 0 10px; }
+article:last-child { margin-bottom: 0; }
+.entry { display: flex; align-items: baseline; justify-content: space-between; gap: 4px 15px; }
+h3 { font-size: 1em; margin: 0; }
+.date { color: var(--muted); font-size: 0.77rem; white-space: nowrap; }
+.context { color: var(--muted); font-size: 0.89em; }
+ul { margin: 4px 0 0; padding-left: 1.1em; }
+li + li { margin-top: 2px; }
+dl { margin: 0; }
+dl > div + div { margin-top: 3px; }
+dt { display: inline; font-weight: bold; }
+dd { display: inline; margin: 0 0 0 0.45em; }
+footer { border-top: 1px solid var(--accent); margin-top: 24px; padding-top: 5px; color: var(--muted); font-size: 0.77rem; }
+@media (max-width: 660px) {
+  main { width: 100%; margin: 0; padding: 26px 22px; box-shadow: none; }
+  .entry { flex-wrap: wrap; }
+}
+@page { size: A4; margin: 14mm 17mm; }
+@media print {
+  body { background: white; font-size: 10pt; line-height: 1.26; }
+  main { margin: 0; padding: 0; width: auto; box-shadow: none; }
+  header { margin-bottom: 13px; }
+  h1 { font-size: 27pt; }
+  h2 { font-size: 9pt; margin-bottom: 5px; break-after: avoid; }
+  .contact, .controls, .date, footer { font-size: 8pt; }
+  .controls { display: none; }
+  section { margin-bottom: 11px; }
+  article { margin-bottom: 6px; break-inside: avoid; }
+  ul { margin-top: 2px; }
+  footer { margin-top: 12px; }
+  #selected-projects { break-before: page; }
+}
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Miryeong Kim</h1>
+      <p>Undergraduate, Digital Healthcare · Seoul National University</p>
+      <div class="contact">
+        <a href="mailto:lisakim0907@snu.ac.kr">lisakim0907@snu.ac.kr</a>
+        <a href="https://www.linkedin.com/in/미령-김-54257036a">LinkedIn</a>
+        <a href="https://github.com/miryeong-kim0907">GitHub</a>
+      </div>
+      <nav class="controls" aria-label="CV language and printing">
+        <a href="index.html" hreflang="ko" lang="ko">한국어</a>
+        <button type="button" id="print-cv">Print / Save as PDF</button>
+      </nav>
+    </header>
+    <section id="research-interests" aria-labelledby="research-interests-heading">
+      <h2 id="research-interests-heading">Research Interests</h2>
+      <p>Mechanistic interpretability of large language models, training data attribution and selection, latent reasoning, and medical AI</p>
+    </section>
+    <section id="education" aria-labelledby="education-heading">
+      <h2 id="education-heading">Education</h2>
+      <article>
+        <div class="entry">
+          <h3>Seoul National University</h3>
+          <span class="date">Mar. 2025 – Present</span>
+        </div>
+        <p class="context">B.S. candidate, School of Transdisciplinary Innovations · Major in Digital Healthcare</p>
+      </article>
+    </section>
+    <section id="research-experience" aria-labelledby="research-experience-heading">
+      <h2 id="research-experience-heading">Research Experience</h2>
+      <article>
+        <div class="entry">
+          <h3>Artificial Intelligence &amp; Biomedical Informatics Lab (AIBL), Seoul National University</h3>
+          <span class="date">Jun. 2026 – Present</span>
+        </div>
+        <p class="context">Undergraduate research · Summer 2026 Undergraduate Research Internship · Advisor: Prof. Kyungsu Kim</p>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>Candidate Generation and Evaluation for Latent Reasoning</h3>
+          <span class="date">Nov. 2026 – Present</span>
+        </div>
+        <p class="context">Ongoing research</p>
+        <ul>
+          <li>Investigate how training data composition affects a learned model’s ability to select correct candidates from multiple latent reasoning trajectories for a math problem.</li>
+          <li>Prepared experimental data splits, generated and cached candidate trajectories with a pretrained model, and assembled a sample for manual review of the answer parser.</li>
+        </ul>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>Sparse Autoencoders &amp; Influence Functions</h3>
+          <span class="date">Jun. 2026 – Present</span>
+        </div>
+        <p class="context">Summer internship and follow-up research</p>
+        <ul>
+          <li>Reviewed sparse autoencoders (SAEs) and training data influence estimation during the summer internship and wrote a research report.</li>
+          <li>Ran controlled experiments on synthetic data to examine SAE feature separation under varied covariance and feature correlations. Compared behavior across initializations and against a covariance-based baseline.</li>
+        </ul>
+      </article>
+    </section>
+    <section id="technical-experience" aria-labelledby="technical-experience-heading">
+      <h2 id="technical-experience-heading">Technical Experience</h2>
+      <dl>
+        <div><dt>Programming and tools</dt><dd>Python, PyTorch, C++, pybind11, Git, Google Colab, LTspice</dd></div>
+        <div><dt>Modeling and evaluation</dt><dd>SAEs, influence functions, Transformers, LoRA, CNNs, AlphaZero/MCTS, multi-seed evaluation</dd></div>
+      </dl>
+    </section>
+    <section id="selected-presentations" aria-labelledby="selected-presentations-heading">
+      <h2 id="selected-presentations-heading">Selected Presentations</h2>
+      <article>
+        <div class="entry">
+          <h3><a href="https://doi.org/10.1038/s41746-026-03355-1">GPS-Lung: Generative AI for CBCT-guided Lung Biopsy</a></h3>
+          <span class="date">Dec. 2026</span>
+        </div>
+        <p class="context">Advanced Medical Devices and Innovative Therapeutic Technologies · Team paper review</p>
+        <ul>
+          <li>Reviewed CycleGAN and DDGAN for synthetic CT generation and discussed the design and limitations of the multicenter randomized controlled trial.</li>
+        </ul>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>Latent Reasoning Research Update</h3>
+          <span class="date">Dec. 2, 2026</span>
+        </div>
+        <p class="context">AIBL research meeting</p>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>Sparse Autoencoder Feature Separation Research Update</h3>
+          <span class="date">Nov. 2, 2026</span>
+        </div>
+        <p class="context">AIBL research progress presentation</p>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>Semi-supervised Abdominal Multi-organ Segmentation by Object-redrawing</h3>
+          <span class="date">Oct. 13, 2026</span>
+        </div>
+        <p class="context">Medical AI and Medical Software Systems · Paper review</p>
+      </article>
+    </section>
+    <section id="selected-projects" aria-labelledby="selected-projects-heading">
+      <h2 id="selected-projects-heading">Selected Projects</h2>
+      <article>
+        <div class="entry">
+          <h3>Kolmogorov–Arnold Networks vs. MLPs on MNIST</h3>
+          <span class="date">Dec. 2026</span>
+        </div>
+        <p class="context">Mathematical Foundations of Deep Learning · Individual project</p>
+        <ul>
+          <li>Implemented a two-layer KAN in PyTorch using piecewise-linear splines and benchmarked it against a parameter-matched MLP across three random seeds.</li>
+          <li>Measured mean test accuracies of 93.68% for the KAN and 95.73% for the MLP. Compared CPU training time and visualized the learned edge functions in the project report.</li>
+        </ul>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>Adaptive Tourniquet and Specimen Error Detection</h3>
+          <span class="date">Fall 2026</span>
+        </div>
+        <p class="context">Advanced Medical Devices and Innovative Therapeutic Technologies · Design proposal</p>
+        <ul>
+          <li>Proposed a tourniquet that adjusts pressure to the patient’s vascular response and software that combines collection records and lab results to infer causes of specimen errors.</li>
+        </ul>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>Drowsiness Detection Alarm Circuit</h3>
+          <span class="date">Spring 2026</span>
+        </div>
+        <p class="context">Basic Circuit Theory and Laboratory · Team project</p>
+        <ul>
+          <li>Built and demonstrated a drowsiness alarm circuit with a team and prepared the design report and final presentation.</li>
+        </ul>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>AlphaZero-based Quoridor AI</h3>
+          <span class="date">Jan. – Feb. 2026</span>
+        </div>
+        <p class="context">Team project</p>
+        <ul>
+          <li>Implemented the Quoridor game environment in C++ and contributed to a team project that used pybind11 to connect a bitboard and MCTS engine to Python-based AlphaZero training.</li>
+        </ul>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>Personal Persona Chatbot Fine-tuning</h3>
+          <span class="date">Dec. 2025</span>
+        </div>
+        <ul>
+          <li>Fine-tuned a Qwen2-1.5B model with LoRA on an NVIDIA A100 to build a personalized chatbot.</li>
+        </ul>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>CNN for Chest X-ray Classification</h3>
+          <span class="date">Aug. 2025</span>
+        </div>
+        <ul>
+          <li>Built a CNN to classify chest radiographs for signs of lung disease, including pneumonia.</li>
+        </ul>
+      </article>
+    </section>
+    <section id="academic-activities-service" aria-labelledby="academic-activities-service-heading">
+      <h2 id="academic-activities-service-heading">Academic Activities &amp; Service</h2>
+      <article>
+        <div class="entry">
+          <h3>Vice President, TI:um (2nd Cohort)</h3>
+        </div>
+        <p class="context">Student-led academic community, SNU School of Transdisciplinary Innovations · Hosted a subgroup development roundtable</p>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>Participant, SNU AI.MED Interdisciplinary Training Program</h3>
+          <span class="date">2026</span>
+        </div>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>Captaincy Team, FOS Boxing Club, Seoul National University</h3>
+          <span class="date">2026</span>
+        </div>
+      </article>
+    </section>
+    <section id="relevant-coursework" aria-labelledby="relevant-coursework-heading">
+      <h2 id="relevant-coursework-heading">Relevant Coursework</h2>
+      <dl>
+        <div><dt>Fall 2026</dt><dd>Mathematical Foundations of Deep Learning, Medical AI and Medical Software Systems, Advanced Medical Devices and Innovative Therapeutic Technologies, Introduction to Probability, The World of Uncertainty and Statistics, Data Structures and Algorithms</dd></div>
+        <div><dt>Spring 2026</dt><dd>Introduction to Data Science, Data Mining and Machine Learning, Basic Circuit Theory and Laboratory</dd></div>
+        <div><dt>Selected topics</dt><dd>Spline approximation, optimization, Transformers, GANs, normalizing flows, autoencoders, diffusion models, and medical image segmentation and translation</dd></div>
+      </dl>
+    </section>
+    <footer>Updated December 2026</footer>
+  </main>
+  <script>
+    document.querySelector("#print-cv").addEventListener("click", () => window.print());
+  </script>
+</body>
+</html>
