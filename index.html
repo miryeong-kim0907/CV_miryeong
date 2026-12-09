@@ -95,8 +95,21 @@ li { margin-bottom: 5px; }
 .compact-list { list-style: none; padding: 0; margin: 0; }
 .compact-list li { position: relative; padding-left: 1em; }
 .compact-list li::before { content: "•"; position: absolute; left: 0; color: var(--primary-color); }
-.compact-list .entry > span:first-child { min-width: 0; overflow-wrap: anywhere; }
-.compact-list cite { color: var(--secondary-color); font-style: italic; }
+.compact-list cite {
+  display: block;
+  color: var(--secondary-color);
+  font-style: italic;
+}
+.compact-list li + li { margin-top: 10px; }
+.entry-details {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 8px 16px;
+  font-size: 0.85em;
+  line-height: 1.45;
+}
+.entry-details .date { text-align: right; }
 dl > div + div { margin-top: 4px; }
 dt { display: inline; font-weight: bold; color: var(--secondary-color); }
 dd { display: inline; margin: 0 0 0 0.45em; }
@@ -152,7 +165,10 @@ dd { display: inline; margin: 0 0 0 0.45em; }
   .context { font-size: 0.89em; }
   ul { margin-top: 2px; }
   li { margin-bottom: 2px; }
-  .compact-list li { margin-top: 1px; margin-bottom: 0; break-inside: avoid; }
+  .compact-list li { margin: 0; break-inside: avoid; }
+  .compact-list li + li { margin-top: 3px; }
+  .entry-details { font-size: 8pt; line-height: inherit; }
+  #selected-projects { break-before: page; }
   .skills-grid { display: block; }
   .skills-grid > div + div { margin-top: 3px; }
   .skills-grid dt, .skills-grid dd, .tag, .skill-separator { display: inline; }
@@ -226,73 +242,108 @@ dd { display: inline; margin: 0 0 0 0.45em; }
     <section id="selected-presentations" aria-labelledby="selected-presentations-heading">
       <h2 id="selected-presentations-heading">Selected Presentations</h2>
       <ul class="compact-list">
-        <li class="entry">
-          <span><cite>GPS-Lung: Generative AI for CBCT-guided Lung Biopsy</cite> — Medical devices course, team paper review</span>
-          <span class="date">Dec. 2026</span>
+        <li>
+          <cite>GPS-Lung: Generative AI for CBCT-guided Lung Biopsy</cite>
+          <div class="entry-details">
+            <span>— Medical devices course, team paper review</span>
+            <span class="date">Dec. 2026</span>
+          </div>
         </li>
-        <li class="entry">
-          <span><cite>Latent Reasoning Research Update</cite> — AIBL research meeting</span>
-          <span class="date">Dec. 2026</span>
+        <li>
+          <cite>Latent Reasoning Research Update</cite>
+          <div class="entry-details">
+            <span>— AIBL research meeting</span>
+            <span class="date">Dec. 2026</span>
+          </div>
         </li>
-        <li class="entry">
-          <span><cite>Sparse Autoencoder Feature Separation Research Update</cite> — AIBL research update</span>
-          <span class="date">Nov. 2026</span>
+        <li>
+          <cite>Sparse Autoencoder Feature Separation Research Update</cite>
+          <div class="entry-details">
+            <span>— AIBL research update</span>
+            <span class="date">Nov. 2026</span>
+          </div>
         </li>
-        <li class="entry">
-          <span><cite>Semi-supervised Abdominal Multi-organ Segmentation by Object-redrawing</cite> — Medical AI course, paper review</span>
-          <span class="date">Oct. 2026</span>
+        <li>
+          <cite>Semi-supervised Abdominal Multi-organ Segmentation by Object-redrawing</cite>
+          <div class="entry-details">
+            <span>— Medical AI course, paper review</span>
+            <span class="date">Oct. 2026</span>
+          </div>
         </li>
-        <li class="entry">
-          <span><cite>Optimization, Transformers, and AlphaZero</cite> — TI:um Sprout, joint talk and poster</span>
-          <span class="date">Sep. 2026</span>
+        <li>
+          <cite>Optimization, Transformers, and AlphaZero</cite>
+          <div class="entry-details">
+            <span>— TI:um Sprout, joint talk and poster</span>
+            <span class="date">Sep. 2026</span>
+          </div>
         </li>
-        <li class="entry">
-          <span><cite>Influence of Data: Measuring the Impact of Training Examples</cite> — TI:um regular academic seminar</span>
-          <span class="date">2026</span>
+        <li>
+          <cite>Influence of Data: Measuring the Impact of Training Examples</cite>
+          <div class="entry-details">
+            <span>— TI:um regular academic seminar</span>
+            <span class="date">Aug. 2026</span>
+          </div>
         </li>
-        <li class="entry">
-          <span><cite>CNN, NLP, and Transformer Workshops and the AlphaZero Project</cite> — TI:um subgroup showcase</span>
-          <span class="date">Mar. 2026</span>
+        <li>
+          <cite>CNN, NLP, and Transformer Workshops and the AlphaZero Project</cite>
+          <div class="entry-details">
+            <span>— TI:um subgroup showcase</span>
+            <span class="date">Mar. 2026</span>
+          </div>
         </li>
-        <li class="entry">
-          <span><cite>Adversarial Attack with Medical AI</cite> — TI:um academic seminar and illustrated summary</span>
-          <span class="date">Jan. 2026</span>
+        <li>
+          <cite>Adversarial Attack with Medical AI</cite>
+          <div class="entry-details">
+            <span>— TI:um academic seminar and illustrated summary</span>
+            <span class="date">Jan. 2026</span>
+          </div>
         </li>
-        <li class="entry">
-          <span><cite>Deep Learning Foundations and CNN Practice</cite> — TI:um subgroup showcase</span>
-          <span class="date">Aug. 2025</span>
+        <li>
+          <cite>Transformers and the Attention Mechanism</cite>
+          <div class="entry-details">
+            <span>— TI:um × GLEAP academic exchange</span>
+            <span class="date">Nov. 2025</span>
+          </div>
         </li>
-        <li class="entry">
-          <span><cite>Transformers and the Attention Mechanism</cite> — TI:um × GLEAP academic exchange</span>
+        <li>
+          <cite>Deep Learning Foundations and CNN Practice</cite>
+          <div class="entry-details">
+            <span>— TI:um subgroup showcase</span>
+            <span class="date">Aug. 2025</span>
+          </div>
         </li>
       </ul>
     </section>
     <section id="selected-projects" aria-labelledby="selected-projects-heading">
       <h2 id="selected-projects-heading">Selected Projects</h2>
       <ul class="compact-list">
-        <li class="entry">
-          <span><cite>Kolmogorov–Arnold Networks vs. MLPs on MNIST</cite> — PyTorch comparison for Mathematical Foundations of Deep Learning</span>
-          <span class="date">Dec. 2026</span>
+        <li>
+          <cite>Kolmogorov–Arnold Networks vs. MLPs on MNIST</cite>
+          <div class="entry-details">
+            <span>— PyTorch comparison for Mathematical Foundations of Deep Learning</span>
+            <span class="date">Dec. 2026</span>
+          </div>
         </li>
-        <li class="entry">
-          <span><cite>Adaptive Tourniquet and Specimen Error Detection</cite> — Medical device design proposal</span>
-          <span class="date">2026</span>
+        <li>
+          <cite>AlphaZero-based Quoridor AI</cite>
+          <div class="entry-details">
+            <span>— Game environment implementation</span>
+            <span class="date">Jan. – Feb. 2026</span>
+          </div>
         </li>
-        <li class="entry">
-          <span><cite>Drowsiness Detection Alarm Circuit</cite> — Circuit theory lab team project</span>
-          <span class="date">2026</span>
+        <li>
+          <cite>Personal Persona Chatbot Fine-tuning</cite>
+          <div class="entry-details">
+            <span>— Qwen2-1.5B with LoRA</span>
+            <span class="date">Dec. 2025</span>
+          </div>
         </li>
-        <li class="entry">
-          <span><cite>AlphaZero-based Quoridor AI</cite> — Game environment implementation</span>
-          <span class="date">Jan. – Feb. 2026</span>
-        </li>
-        <li class="entry">
-          <span><cite>Personal Persona Chatbot Fine-tuning</cite> — Qwen2-1.5B with LoRA</span>
-          <span class="date">Dec. 2025</span>
-        </li>
-        <li class="entry">
-          <span><cite>CNN for Chest X-ray Classification</cite> — Medical imaging practice</span>
-          <span class="date">Aug. 2025</span>
+        <li>
+          <cite>CNN for Chest X-ray Classification</cite>
+          <div class="entry-details">
+            <span>— Medical imaging practice</span>
+            <span class="date">Aug. 2025</span>
+          </div>
         </li>
       </ul>
     </section>
@@ -301,6 +352,7 @@ dd { display: inline; margin: 0 0 0 0.45em; }
       <article>
         <div class="entry">
           <h3>Vice President, TI:um (2nd Administration)</h3>
+          <span class="date">Mar. 2026 – Present</span>
         </div>
         <p class="context">Student-led academic community, SNU School of Transdisciplinary Innovations</p>
       </article>

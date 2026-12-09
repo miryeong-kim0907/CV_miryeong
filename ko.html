@@ -95,8 +95,21 @@ li { margin-bottom: 5px; }
 .compact-list { list-style: none; padding: 0; margin: 0; }
 .compact-list li { position: relative; padding-left: 1em; }
 .compact-list li::before { content: "•"; position: absolute; left: 0; color: var(--primary-color); }
-.compact-list .entry > span:first-child { min-width: 0; overflow-wrap: anywhere; }
-.compact-list cite { color: var(--secondary-color); font-style: italic; }
+.compact-list cite {
+  display: block;
+  color: var(--secondary-color);
+  font-style: italic;
+}
+.compact-list li + li { margin-top: 10px; }
+.entry-details {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 8px 16px;
+  font-size: 0.85em;
+  line-height: 1.45;
+}
+.entry-details .date { text-align: right; }
 dl > div + div { margin-top: 4px; }
 dt { display: inline; font-weight: bold; color: var(--secondary-color); }
 dd { display: inline; margin: 0 0 0 0.45em; }
@@ -152,7 +165,10 @@ dd { display: inline; margin: 0 0 0 0.45em; }
   .context { font-size: 0.89em; }
   ul { margin-top: 2px; }
   li { margin-bottom: 2px; }
-  .compact-list li { margin-top: 1px; margin-bottom: 0; break-inside: avoid; }
+  .compact-list li { margin: 0; break-inside: avoid; }
+  .compact-list li + li { margin-top: 3px; }
+  .entry-details { font-size: 8pt; line-height: inherit; }
+  #selected-projects { break-before: page; }
   .skills-grid { display: block; }
   .skills-grid > div + div { margin-top: 3px; }
   .skills-grid dt, .skills-grid dd, .tag, .skill-separator { display: inline; }
@@ -226,73 +242,108 @@ dd { display: inline; margin: 0 0 0 0.45em; }
     <section id="selected-presentations" aria-labelledby="selected-presentations-heading">
       <h2 id="selected-presentations-heading">Selected Presentations</h2>
       <ul class="compact-list">
-        <li class="entry">
-          <span><cite>GPS-Lung: GAN을 활용한 폐생검 시술 보조</cite> — 첨단의료장비와 혁신치료기술 팀 논문 발표</span>
-          <span class="date">2026.12</span>
+        <li>
+          <cite>GPS-Lung: GAN을 활용한 폐생검 시술 보조</cite>
+          <div class="entry-details">
+            <span>— 첨단의료장비와 혁신치료기술 팀 논문 발표</span>
+            <span class="date">2026.12</span>
+          </div>
         </li>
-        <li class="entry">
-          <span><cite>Latent Reasoning 실험 진행 보고</cite> — AIBL 연구 미팅</span>
-          <span class="date">2026.12</span>
+        <li>
+          <cite>Latent Reasoning 실험 진행 보고</cite>
+          <div class="entry-details">
+            <span>— AIBL 연구 미팅</span>
+            <span class="date">2026.12</span>
+          </div>
         </li>
-        <li class="entry">
-          <span><cite>희소 오토인코더의 특징 분리 실험 진행 보고</cite> — AIBL 연구 진행 발표</span>
-          <span class="date">2026.11</span>
+        <li>
+          <cite>희소 오토인코더의 특징 분리 실험 진행 보고</cite>
+          <div class="entry-details">
+            <span>— AIBL 연구 진행 발표</span>
+            <span class="date">2026.11</span>
+          </div>
         </li>
-        <li class="entry">
-          <span><cite>Semi-supervised Abdominal Multi-organ Segmentation by Object-redrawing</cite> — 의료인공지능과 의료소프트웨어시스템 논문 발표</span>
-          <span class="date">2026.10</span>
+        <li>
+          <cite>Semi-supervised Abdominal Multi-organ Segmentation by Object-redrawing</cite>
+          <div class="entry-details">
+            <span>— 의료인공지능과 의료소프트웨어시스템 논문 발표</span>
+            <span class="date">2026.10</span>
+          </div>
         </li>
-        <li class="entry">
-          <span><cite>Optimization, Transformer, AlphaZero</cite> — TI:um Sprout 공동 발표 및 포스터</span>
-          <span class="date">2026.09</span>
+        <li>
+          <cite>Optimization, Transformer, AlphaZero</cite>
+          <div class="entry-details">
+            <span>— TI:um Sprout 공동 발표 및 포스터</span>
+            <span class="date">2026.09</span>
+          </div>
         </li>
-        <li class="entry">
-          <span><cite>Influence of Data — 데이터가 모델에 주는 영향을 측정하는 방법</cite> — TI:um 정기학술세미나</span>
-          <span class="date">2026</span>
+        <li>
+          <cite>Influence of Data — 데이터가 모델에 주는 영향을 측정하는 방법</cite>
+          <div class="entry-details">
+            <span>— TI:um 정기학술세미나</span>
+            <span class="date">2026.08</span>
+          </div>
         </li>
-        <li class="entry">
-          <span><cite>CNN·NLP·Transformer 실습과 AlphaZero 프로젝트</cite> — TI:um Subgroup 활동공유회</span>
-          <span class="date">2026.03</span>
+        <li>
+          <cite>CNN·NLP·Transformer 실습과 AlphaZero 프로젝트</cite>
+          <div class="entry-details">
+            <span>— TI:um Subgroup 활동공유회</span>
+            <span class="date">2026.03</span>
+          </div>
         </li>
-        <li class="entry">
-          <span><cite>Adversarial Attack with Medical AI</cite> — TI:um 학술세미나 및 카드뉴스</span>
-          <span class="date">2026.01</span>
+        <li>
+          <cite>Adversarial Attack with Medical AI</cite>
+          <div class="entry-details">
+            <span>— TI:um 학술세미나 및 카드뉴스</span>
+            <span class="date">2026.01</span>
+          </div>
         </li>
-        <li class="entry">
-          <span><cite>딥러닝 기초와 CNN 실습</cite> — TI:um Subgroup 활동공유회</span>
-          <span class="date">2025.08</span>
+        <li>
+          <cite>Transformer와 Attention Mechanism</cite>
+          <div class="entry-details">
+            <span>— TI:um × GLEAP 학술 교류</span>
+            <span class="date">2025.11</span>
+          </div>
         </li>
-        <li class="entry">
-          <span><cite>Transformer와 Attention Mechanism</cite> — TI:um × GLEAP 학술 교류</span>
+        <li>
+          <cite>딥러닝 기초와 CNN 실습</cite>
+          <div class="entry-details">
+            <span>— TI:um Subgroup 활동공유회</span>
+            <span class="date">2025.08</span>
+          </div>
         </li>
       </ul>
     </section>
     <section id="selected-projects" aria-labelledby="selected-projects-heading">
       <h2 id="selected-projects-heading">Selected Projects</h2>
       <ul class="compact-list">
-        <li class="entry">
-          <span><cite>Kolmogorov–Arnold Network와 MLP의 MNIST 분류 비교</cite> — 심층신경망의 수학적 기초 과목에서 PyTorch로 비교 실험</span>
-          <span class="date">2026.12</span>
+        <li>
+          <cite>Kolmogorov–Arnold Network와 MLP의 MNIST 분류 비교</cite>
+          <div class="entry-details">
+            <span>— 심층신경망의 수학적 기초 과목에서 PyTorch로 비교 실험</span>
+            <span class="date">2026.12</span>
+          </div>
         </li>
-        <li class="entry">
-          <span><cite>채혈 오류를 줄이기 위한 적응형 토니켓과 검체 오류 판별</cite> — 의료기기 설계 제안</span>
-          <span class="date">2026</span>
+        <li>
+          <cite>AlphaZero 기반 Quoridor AI</cite>
+          <div class="entry-details">
+            <span>— 게임 환경 구현</span>
+            <span class="date">2026.01 – 2026.02</span>
+          </div>
         </li>
-        <li class="entry">
-          <span><cite>졸음 감지 경보 회로</cite> — 기초회로이론 및 실습 팀 프로젝트</span>
-          <span class="date">2026</span>
+        <li>
+          <cite>Personal Persona Chatbot Fine-tuning</cite>
+          <div class="entry-details">
+            <span>— Qwen2-1.5B 기반 LoRA 파인튜닝</span>
+            <span class="date">2025.12</span>
+          </div>
         </li>
-        <li class="entry">
-          <span><cite>AlphaZero 기반 Quoridor AI</cite> — 게임 환경 구현</span>
-          <span class="date">2026.01 – 2026.02</span>
-        </li>
-        <li class="entry">
-          <span><cite>Personal Persona Chatbot Fine-tuning</cite> — Qwen2-1.5B 기반 LoRA 파인튜닝</span>
-          <span class="date">2025.12</span>
-        </li>
-        <li class="entry">
-          <span><cite>CNN 기반 흉부 X선 영상 분류</cite> — 의료영상 실습</span>
-          <span class="date">2025.08</span>
+        <li>
+          <cite>CNN 기반 흉부 X선 영상 분류</cite>
+          <div class="entry-details">
+            <span>— 의료영상 실습</span>
+            <span class="date">2025.08</span>
+          </div>
         </li>
       </ul>
     </section>
@@ -301,6 +352,7 @@ dd { display: inline; margin: 0 0 0 0.45em; }
       <article>
         <div class="entry">
           <h3>TI:um 2대 부회장</h3>
+          <span class="date">2026.03 – 현재</span>
         </div>
         <p class="context">서울대학교 첨단융합학부 학생 주도 학술공동체</p>
       </article>
