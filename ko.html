@@ -108,10 +108,6 @@ li { margin-bottom: 5px; }
 }
 .compact-list li + li { margin-top: 10px; }
 .entry-details {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: baseline;
-  column-gap: 24px;
   margin-top: 5px;
   font-size: 0.85em;
   line-height: 1.45;
@@ -121,7 +117,10 @@ li { margin-bottom: 5px; }
   font-size: inherit;
   font-weight: 400;
   font-variant-numeric: tabular-nums;
-  text-align: right;
+  display: inline-block;
+  margin-inline-start: 0.4em;
+  padding-inline-start: 0.6em;
+  border-inline-start: 1px solid #94a3b8;
 }
 dl > div + div { margin-top: 4px; }
 dt { display: inline; font-weight: bold; color: var(--secondary-color); }
@@ -154,7 +153,6 @@ dd { display: inline; margin: 0 0 0 0.45em; }
   .skills-grid { grid-template-columns: 1fr; gap: 10px; }
   .entry { flex-direction: column; gap: 0; }
   .date { font-size: 0.85em; }
-  .entry-details { column-gap: 16px; }
 }
 @page { size: A4; margin: 11mm 16mm; }
 @media print {
