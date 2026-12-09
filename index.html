@@ -56,6 +56,7 @@ h3, p, li, dd, .contact a { overflow-wrap: anywhere; }
   font-size: 0.9rem;
 }
 .contact { margin-top: 10px; }
+.last-updated { margin-bottom: 4px; color: var(--text-color); font-size: 0.85rem; }
 .controls { margin-top: 8px; }
 .contact a, .controls a { text-decoration: none; }
 .contact a:hover, .controls a:hover { text-decoration: underline; }
@@ -92,6 +93,8 @@ h3 { margin: 0; color: var(--secondary-color); font-size: 1em; }
 ul { padding-left: 20px; margin: 8px 0 0; }
 li { margin-bottom: 5px; }
 .compact-list { list-style: none; padding: 0; margin: 0; }
+.compact-list li { position: relative; padding-left: 1em; }
+.compact-list li::before { content: "•"; position: absolute; left: 0; color: var(--primary-color); }
 .compact-list .entry > span:first-child { min-width: 0; overflow-wrap: anywhere; }
 .compact-list cite { color: var(--secondary-color); font-style: italic; }
 dl > div + div { margin-top: 4px; }
@@ -118,7 +121,6 @@ dd { display: inline; margin: 0 0 0 0.45em; }
   clip-path: inset(50%);
   white-space: nowrap;
 }
-footer { border-top: 1px solid #e2e8f0; padding-top: 10px; font-size: 0.82rem; }
 @media screen and (max-width: 600px) {
   main { width: calc(100% - 20px); margin: 10px auto; padding: 20px; }
   h1 { font-size: clamp(1.65rem, 6vw, 2.5rem); }
@@ -141,7 +143,7 @@ footer { border-top: 1px solid #e2e8f0; padding-top: 10px; font-size: 0.82rem; }
     border-bottom: 1px solid var(--primary-color);
     break-after: avoid;
   }
-  .contact, .date, footer { font-size: 8pt; }
+  .contact, .date, .last-updated { font-size: 8pt; }
   .contact { margin-top: 4px; }
   .date { font-family: system-ui, sans-serif; font-weight: 400; }
   .controls { display: none; }
@@ -157,13 +159,27 @@ footer { border-top: 1px solid #e2e8f0; padding-top: 10px; font-size: 0.82rem; }
   .skills-grid dd { margin-left: 0.45em; }
   .tag { background: transparent; padding: 0; margin: 0; font: inherit; }
   .skill-separator { position: static; clip-path: none; }
-  footer { margin-top: 8px; padding-top: 5px; }
+  #relevant-coursework .skills-grid { display: grid; gap: 3px 12px; }
+  #relevant-coursework .skills-grid > div { margin: 0; }
+  #relevant-coursework .skills-grid dt { display: block; margin: 0 0 1px; }
+  #relevant-coursework .skills-grid dd { margin: 0; }
+  #relevant-coursework .tag {
+    display: inline-block;
+    padding: 0 4px;
+    margin: 0 3px 1px 0;
+    background: #e2e8f0;
+    font-size: 8pt;
+    print-color-adjust: exact;
+  }
+  #relevant-coursework .skill-separator { position: absolute; clip-path: inset(50%); }
+  .last-updated { margin-bottom: 2px; }
 }
   </style>
 </head>
 <body>
   <main>
     <header>
+      <p class="last-updated">Last updated <time datetime="2026-12">December 2026</time></p>
       <h1>Miryeong Kim</h1>
       <p>Undergraduate, Digital Healthcare · Seoul National University</p>
       <div class="contact">
@@ -178,7 +194,7 @@ footer { border-top: 1px solid #e2e8f0; padding-top: 10px; font-size: 0.82rem; }
     </header>
     <section id="research-interests" aria-labelledby="research-interests-heading">
       <h2 id="research-interests-heading">Research Interests</h2>
-      <p>Mechanistic interpretability of large language models, training data attribution and selection, latent reasoning, and medical AI</p>
+      <p>Mechanistic Interpretability, Data Curation, LLMs, Generative Models, and medical AI</p>
     </section>
     <section id="education" aria-labelledby="education-heading">
       <h2 id="education-heading">Education</h2>
@@ -204,35 +220,35 @@ footer { border-top: 1px solid #e2e8f0; padding-top: 10px; font-size: 0.82rem; }
       <h2 id="technical-experience-heading">Technical Experience</h2>
       <dl class="skills-grid">
         <div><dt>Programming and tools</dt><dd><span class="tag">Python</span><span class="skill-separator">, </span><span class="tag">PyTorch</span><span class="skill-separator">, </span><span class="tag">Google Colab</span><span class="skill-separator">, </span><span class="tag">LTspice</span></dd></div>
-        <div><dt>Modeling and evaluation</dt><dd><span class="tag">SAEs</span><span class="skill-separator">, </span><span class="tag">influence functions</span><span class="skill-separator">, </span><span class="tag">Transformers</span><span class="skill-separator">, </span><span class="tag">LoRA</span><span class="skill-separator">, </span><span class="tag">CNNs</span><span class="skill-separator">, </span><span class="tag">AlphaZero/MCTS</span></dd></div>
+        <div><dt>Modeling and evaluation</dt><dd><span class="tag">SAEs</span><span class="skill-separator">, </span><span class="tag">Influence Functions</span><span class="skill-separator">, </span><span class="tag">Transformers</span><span class="skill-separator">, </span><span class="tag">LoRA</span><span class="skill-separator">, </span><span class="tag">CNNs</span><span class="skill-separator">, </span><span class="tag">AlphaZero/MCTS</span></dd></div>
       </dl>
     </section>
     <section id="selected-presentations" aria-labelledby="selected-presentations-heading">
       <h2 id="selected-presentations-heading">Selected Presentations</h2>
       <ul class="compact-list">
         <li class="entry">
-          <span><cite><a href="https://doi.org/10.1038/s41746-026-03355-1">GPS-Lung: Generative AI for CBCT-guided Lung Biopsy</a></cite> — Medical devices course, team paper review</span>
+          <span><cite>GPS-Lung: Generative AI for CBCT-guided Lung Biopsy</cite> — Medical devices course, team paper review</span>
           <span class="date">Dec. 2026</span>
         </li>
         <li class="entry">
           <span><cite>Latent Reasoning Research Update</cite> — AIBL research meeting</span>
-          <span class="date">Dec. 2, 2026</span>
+          <span class="date">Dec. 2026</span>
         </li>
         <li class="entry">
           <span><cite>Sparse Autoencoder Feature Separation Research Update</cite> — AIBL research update</span>
-          <span class="date">Nov. 2, 2026</span>
+          <span class="date">Nov. 2026</span>
         </li>
         <li class="entry">
           <span><cite>Semi-supervised Abdominal Multi-organ Segmentation by Object-redrawing</cite> — Medical AI course, paper review</span>
-          <span class="date">Oct. 13, 2026</span>
+          <span class="date">Oct. 2026</span>
         </li>
         <li class="entry">
           <span><cite>Optimization, Transformers, and AlphaZero</cite> — TI:um Sprout, joint talk and poster</span>
-          <span class="date">Sep. 11, 2026</span>
+          <span class="date">Sep. 2026</span>
         </li>
         <li class="entry">
           <span><cite>Influence of Data: Measuring the Impact of Training Examples</cite> — TI:um regular academic seminar</span>
-          <span class="date">Fall 2026</span>
+          <span class="date">2026</span>
         </li>
         <li class="entry">
           <span><cite>CNN, NLP, and Transformer Workshops and the AlphaZero Project</cite> — TI:um subgroup showcase</span>
@@ -240,7 +256,7 @@ footer { border-top: 1px solid #e2e8f0; padding-top: 10px; font-size: 0.82rem; }
         </li>
         <li class="entry">
           <span><cite>Adversarial Attack with Medical AI</cite> — TI:um academic seminar and illustrated summary</span>
-          <span class="date">Jan. 18, 2026</span>
+          <span class="date">Jan. 2026</span>
         </li>
         <li class="entry">
           <span><cite>Deep Learning Foundations and CNN Practice</cite> — TI:um subgroup showcase</span>
@@ -260,11 +276,11 @@ footer { border-top: 1px solid #e2e8f0; padding-top: 10px; font-size: 0.82rem; }
         </li>
         <li class="entry">
           <span><cite>Adaptive Tourniquet and Specimen Error Detection</cite> — Medical device design proposal</span>
-          <span class="date">Fall 2026</span>
+          <span class="date">2026</span>
         </li>
         <li class="entry">
           <span><cite>Drowsiness Detection Alarm Circuit</cite> — Circuit theory lab team project</span>
-          <span class="date">Spring 2026</span>
+          <span class="date">2026</span>
         </li>
         <li class="entry">
           <span><cite>AlphaZero-based Quoridor AI</cite> — Game environment implementation</span>
@@ -294,20 +310,17 @@ footer { border-top: 1px solid #e2e8f0; padding-top: 10px; font-size: 0.82rem; }
           <span class="date">Aug. 2025 – Present</span>
         </div>
         <p class="context">TI:um AI and software development subgroup</p>
-        <ul>
-          <li>Organize AI study sessions, hands-on PyTorch workshops, and team projects. Led a session on ML and DL fundamentals with PyTorch, and coordinated study of CNNs, NLP, and optimization alongside the AlphaZero project.</li>
-        </ul>
       </article>
       <article>
         <div class="entry">
-          <h3>Participant, Northeast Asia Student Round Table (SRT)</h3>
-          <span class="date">Aug. 11–20, 2026</span>
+          <h3>Northeast Asia Student Round Table (SRT)</h3>
+          <span class="date">Aug. 2026</span>
         </div>
-        <p class="context">Summer Leadership Conference · Hosted by National Chengchi University, Taiwan · Student-led academic and cultural exchange</p>
+        <p class="context">Summer Leadership Conference · Student-led academic and cultural exchange</p>
       </article>
       <article>
         <div class="entry">
-          <h3>Participant, SNU AI.MED Interdisciplinary Training Program</h3>
+          <h3>SNU AI.MED Interdisciplinary Training Program</h3>
           <span class="date">2026</span>
         </div>
       </article>
@@ -320,13 +333,15 @@ footer { border-top: 1px solid #e2e8f0; padding-top: 10px; font-size: 0.82rem; }
     </section>
     <section id="relevant-coursework" aria-labelledby="relevant-coursework-heading">
       <h2 id="relevant-coursework-heading">Relevant Coursework</h2>
-      <dl>
-        <div><dt>Fall 2026</dt><dd>Mathematical Foundations of Deep Learning, Medical AI and Medical Software Systems, Advanced Medical Devices and Innovative Therapeutic Technologies, Understanding the Human Body for Digital Healthcare Majors, Introduction to Probability, Data Structures and Algorithms</dd></div>
-        <div><dt>Spring 2026</dt><dd>Introduction to Data Science, Data Mining and Machine Learning, Engineering Mathematics I, Basic Circuit Theory and Laboratory</dd></div>
-        <div><dt>Winter Session 2025–26</dt><dd>Linear Algebra</dd></div>
+      <dl class="skills-grid">
+        <div><dt>Machine Learning</dt><dd><span class="tag">Data Mining and Machine Learning</span><span class="skill-separator">, </span><span class="tag">Mathematical Foundations of Deep Learning</span></dd></div>
+        <div><dt>Mathematics</dt><dd><span class="tag">Linear Algebra</span><span class="skill-separator">, </span><span class="tag">Engineering Mathematics I</span><span class="skill-separator">, </span><span class="tag">Introduction to Probability</span></dd></div>
+        <div><dt>Data Science &amp; Computing</dt><dd><span class="tag">Introduction to Data Science</span><span class="skill-separator">, </span><span class="tag">Data Structures and Algorithms</span></dd></div>
+        <div><dt>Digital Healthcare</dt><dd><span class="tag">Medical AI and Medical Software Systems</span><span class="skill-separator">, </span><span class="tag">Advanced Medical Devices and Innovative Therapeutic Technologies</span><span class="skill-separator">, </span><span class="tag">Understanding the Human Body for Digital Healthcare Majors</span></dd></div>
+        <div><dt>Chemistry</dt><dd><span class="tag">Fundamentals of Organic Chemistry</span><span class="skill-separator">, </span><span class="tag">Fundamentals of Physical Chemistry</span></dd></div>
+        <div><dt>Electrical Engineering</dt><dd><span class="tag">Basic Circuit Theory and Laboratory</span></dd></div>
       </dl>
     </section>
-    <footer>Updated December 2026</footer>
   </main>
   <script>
     document.querySelector("#print-cv").addEventListener("click", () => window.print());
