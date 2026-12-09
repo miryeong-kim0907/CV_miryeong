@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>김미령 (Miryeong Kim) | Curriculum Vitae</title>
+  <link rel="alternate" hreflang="en" href="index.html">
+  <style>
+:root {
+  color-scheme: light;
+  --ink: #172025;
+  --muted: #4b555d;
+  --accent: #174453;
+  --page: #fff;
+  --background: #f0f2f3;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--background);
+  font: 16px/1.43 Georgia, "Times New Roman", "Noto Serif KR", "Malgun Gothic", serif;
+}
+a { color: var(--accent); text-underline-offset: 0.18em; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+main {
+  width: min(100% - 40px, 900px);
+  padding: 46px 60px 34px;
+  margin: 32px auto;
+  background: var(--page);
+  box-shadow: 0 1px 4px #17202518;
+}
+header { position: relative; margin-bottom: 24px; }
+h1 { font-size: clamp(1.9rem, 5vw, 3rem); line-height: 1.15; margin: 0 0 4px; }
+h2, .date, .controls, footer {
+  font-family: system-ui, "Malgun Gothic", sans-serif;
+}
+h2 {
+  font-size: 0.92rem;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.045em;
+  margin: 0 0 8px;
+  border-bottom: 1px solid var(--accent);
+  padding-bottom: 2px;
+}
+p { margin: 0; }
+:lang(ko) { word-break: keep-all; }
+h3, p, li, dd, .contact a { overflow-wrap: anywhere; }
+.contact { display: flex; gap: 6px 14px; flex-wrap: wrap; margin-top: 4px; font-size: 0.89rem; }
+.controls { display: flex; align-items: center; gap: 8px 14px; flex-wrap: wrap; margin-top: 12px; font-size: 0.84rem; }
+button {
+  padding: 0;
+  border: 0;
+  color: var(--accent);
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+section { margin-bottom: 18px; }
+article { margin: 0 0 10px; }
+article:last-child { margin-bottom: 0; }
+.entry { display: flex; align-items: baseline; justify-content: space-between; gap: 4px 15px; }
+h3 { font-size: 1em; margin: 0; }
+.date { color: var(--muted); font-size: 0.77rem; white-space: nowrap; }
+.context { color: var(--muted); font-size: 0.89em; }
+ul { margin: 4px 0 0; padding-left: 1.1em; }
+li + li { margin-top: 2px; }
+.compact-list { list-style: none; padding: 0; margin: 0; }
+.compact-list li { margin-top: 4px; }
+.compact-list .entry > span:first-child { min-width: 0; overflow-wrap: anywhere; }
+.compact-list cite { font-style: italic; }
+dl { margin: 0; }
+dl > div + div { margin-top: 3px; }
+dt { display: inline; font-weight: bold; }
+dd { display: inline; margin: 0 0 0 0.45em; }
+footer { border-top: 1px solid var(--accent); margin-top: 24px; padding-top: 5px; color: var(--muted); font-size: 0.77rem; }
+@media (max-width: 660px) {
+  main { width: 100%; margin: 0; padding: 26px 22px; box-shadow: none; }
+  .entry { flex-wrap: wrap; }
+}
+@page { size: A4; margin: 11mm 16mm; }
+@media print {
+  body { background: white; font-size: 9.5pt; line-height: 1.20; }
+  main { margin: 0; padding: 0; width: auto; box-shadow: none; }
+  header { margin-bottom: 10px; }
+  h1 { font-size: 27pt; }
+  h2 { font-size: 9pt; margin-bottom: 4px; break-after: avoid; }
+  .contact, .controls, .date, footer { font-size: 8pt; }
+  .controls { display: none; }
+  section { margin-bottom: 8px; }
+  article { margin-bottom: 4px; break-inside: avoid; }
+  ul { margin-top: 2px; }
+  footer { margin-top: 8px; }
+  .compact-list li { margin-top: 1px; break-inside: avoid; }
+}
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>김미령 (Miryeong Kim)</h1>
+      <p>서울대학교 첨단융합학부 · 디지털헬스케어 전공</p>
+      <div class="contact">
+        <a href="mailto:lisakim0907@snu.ac.kr">lisakim0907@snu.ac.kr</a>
+        <a href="https://www.linkedin.com/in/미령-김-54257036a">LinkedIn</a>
+        <a href="https://github.com/miryeong-kim0907">GitHub</a>
+      </div>
+      <nav class="controls" aria-label="CV 언어 및 인쇄">
+        <a href="index.html" hreflang="en" lang="en">English</a>
+        <button type="button" id="print-cv">인쇄 / PDF로 저장</button>
+      </nav>
+    </header>
+    <section id="research-interests" aria-labelledby="research-interests-heading">
+      <h2 id="research-interests-heading">Research Interests</h2>
+      <p>대규모 언어 모델 해석 가능성, 학습 데이터 영향도와 선별, 잠재 공간 추론, 의료 인공지능</p>
+    </section>
+    <section id="education" aria-labelledby="education-heading">
+      <h2 id="education-heading">Education</h2>
+      <article>
+        <div class="entry">
+          <h3>서울대학교</h3>
+          <span class="date">2025.03 – 현재</span>
+        </div>
+        <p class="context">첨단융합학부 학사 과정 · 디지털헬스케어 전공</p>
+      </article>
+    </section>
+    <section id="research-experience" aria-labelledby="research-experience-heading">
+      <h2 id="research-experience-heading">Research Experience</h2>
+      <article>
+        <div class="entry">
+          <h3>Artificial Intelligence &amp; Biomedical Informatics Lab (AIBL), 서울대학교</h3>
+          <span class="date">2026.06 – 현재</span>
+        </div>
+        <p class="context">지도교수: 김경수 교수</p>
+      </article>
+    </section>
+    <section id="technical-experience" aria-labelledby="technical-experience-heading">
+      <h2 id="technical-experience-heading">Technical Experience</h2>
+      <dl>
+        <div><dt>프로그래밍 및 도구</dt><dd>Python, PyTorch, Google Colab, LTspice</dd></div>
+        <div><dt>모델링 및 평가</dt><dd>SAE, Influence Function, Transformer, LoRA, CNN, AlphaZero/MCTS</dd></div>
+      </dl>
+    </section>
+    <section id="selected-presentations" aria-labelledby="selected-presentations-heading">
+      <h2 id="selected-presentations-heading">Selected Presentations</h2>
+      <ul class="compact-list">
+        <li class="entry">
+          <span><cite><a href="https://doi.org/10.1038/s41746-026-03355-1">GPS-Lung: GAN을 활용한 폐생검 시술 보조</a></cite> — 첨단의료장비와 혁신치료기술 팀 논문 발표</span>
+          <span class="date">2026.12</span>
+        </li>
+        <li class="entry">
+          <span><cite>Latent Reasoning 실험 진행 보고</cite> — AIBL 연구 미팅</span>
+          <span class="date">2026.12.02</span>
+        </li>
+        <li class="entry">
+          <span><cite>희소 오토인코더의 특징 분리 실험 진행 보고</cite> — AIBL 연구 진행 발표</span>
+          <span class="date">2026.11.02</span>
+        </li>
+        <li class="entry">
+          <span><cite>Semi-supervised Abdominal Multi-organ Segmentation by Object-redrawing</cite> — 의료인공지능과 의료소프트웨어시스템 논문 발표</span>
+          <span class="date">2026.10.13</span>
+        </li>
+        <li class="entry">
+          <span><cite>Optimization, Transformer, AlphaZero</cite> — TI:um Sprout 공동 발표 및 포스터</span>
+          <span class="date">2026.09.11</span>
+        </li>
+        <li class="entry">
+          <span><cite>Influence of Data — 데이터가 모델에 주는 영향을 측정하는 방법</cite> — TI:um 정기학술세미나</span>
+          <span class="date">2026년 2학기</span>
+        </li>
+        <li class="entry">
+          <span><cite>CNN·NLP·Transformer 실습과 AlphaZero 프로젝트</cite> — TI:um Subgroup 활동공유회</span>
+          <span class="date">2026.03</span>
+        </li>
+        <li class="entry">
+          <span><cite>Adversarial Attack with Medical AI</cite> — TI:um 학술세미나 및 카드뉴스</span>
+          <span class="date">2026.01.18</span>
+        </li>
+        <li class="entry">
+          <span><cite>딥러닝 기초와 CNN 실습</cite> — TI:um Subgroup 활동공유회</span>
+          <span class="date">2025.08</span>
+        </li>
+        <li class="entry">
+          <span><cite>Transformer와 Attention Mechanism</cite> — TI:um × GLEAP 학술 교류</span>
+        </li>
+      </ul>
+    </section>
+    <section id="selected-projects" aria-labelledby="selected-projects-heading">
+      <h2 id="selected-projects-heading">Selected Projects</h2>
+      <ul class="compact-list">
+        <li class="entry">
+          <span><cite>Kolmogorov–Arnold Network와 MLP의 MNIST 분류 비교</cite> — 심층신경망의 수학적 기초 과목에서 PyTorch로 비교 실험</span>
+          <span class="date">2026.12</span>
+        </li>
+        <li class="entry">
+          <span><cite>채혈 오류를 줄이기 위한 적응형 토니켓과 검체 오류 판별</cite> — 의료기기 설계 제안</span>
+          <span class="date">2026년 2학기</span>
+        </li>
+        <li class="entry">
+          <span><cite>졸음 감지 경보 회로</cite> — 기초회로이론 및 실습 팀 프로젝트</span>
+          <span class="date">2026년 1학기</span>
+        </li>
+        <li class="entry">
+          <span><cite>AlphaZero 기반 Quoridor AI</cite> — 게임 환경 구현</span>
+          <span class="date">2026.01 – 02</span>
+        </li>
+        <li class="entry">
+          <span><cite>Personal Persona Chatbot Fine-tuning</cite> — Qwen2-1.5B 기반 LoRA 파인튜닝</span>
+          <span class="date">2025.12</span>
+        </li>
+        <li class="entry">
+          <span><cite>CNN 기반 흉부 X선 영상 분류</cite> — 의료영상 실습</span>
+          <span class="date">2025.08</span>
+        </li>
+      </ul>
+    </section>
+    <section id="academic-activities-service" aria-labelledby="academic-activities-service-heading">
+      <h2 id="academic-activities-service-heading">Academic Activities &amp; Service</h2>
+      <article>
+        <div class="entry">
+          <h3>TI:um 2대 부회장</h3>
+        </div>
+        <p class="context">서울대학교 첨단융합학부 학생 주도 학술공동체</p>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>개발 프로그램 간담회 운영 (Host)</h3>
+          <span class="date">2025.08 – 현재</span>
+        </div>
+        <p class="context">TI:um AI·개발 Subgroup</p>
+        <ul>
+          <li>AI 스터디, PyTorch 실습, 팀 프로젝트를 기획·운영. PyTorch를 활용한 ML·DL 기초를 발표하고, CNN·NLP·최적화 학습과 AlphaZero 프로젝트를 진행.</li>
+        </ul>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>동북아시아 학생 원탁회의(SRT) SLC 참가</h3>
+          <span class="date">2026.08.11 – 20</span>
+        </div>
+        <p class="context">Summer Leadership Conference · 대만 국립정치대학교(NCCU) 주관 · 학생 주도 국제교류 및 학술 토론</p>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>SNU AI.MED 융합인재 양성 사업 참여</h3>
+          <span class="date">2026</span>
+        </div>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>서울대학교 복싱동아리 FOS 주장단</h3>
+          <span class="date">2026</span>
+        </div>
+      </article>
+    </section>
+    <section id="relevant-coursework" aria-labelledby="relevant-coursework-heading">
+      <h2 id="relevant-coursework-heading">Relevant Coursework</h2>
+      <dl>
+        <div><dt>2026학년도 2학기</dt><dd>심층신경망의 수학적 기초, 의료인공지능 및 의료소프트웨어 시스템, 첨단의료장비와 혁신치료기술, 디지털헬스케어 전공자를 위한 우리 몸의 이해, 확률론개론, 자료구조와 알고리즘</dd></div>
+        <div><dt>2026학년도 1학기</dt><dd>데이터과학개론, 데이터마이닝과 기계학습, 공학수학 1, 기초회로 이론 및 실습</dd></div>
+        <div><dt>2025학년도 동계 계절학기</dt><dd>선형대수학</dd></div>
+      </dl>
+    </section>
+    <footer>2026년 12월 업데이트</footer>
+  </main>
+  <script>
+    document.querySelector("#print-cv").addEventListener("click", () => window.print());
+  </script>
+</body>
+</html>
