@@ -77,9 +77,9 @@ footer { border-top: 1px solid var(--accent); margin-top: 24px; padding-top: 5px
   main { width: 100%; margin: 0; padding: 26px 22px; box-shadow: none; }
   .entry { flex-wrap: wrap; }
 }
-@page { size: A4; margin: 14mm 17mm; }
+@page { size: A4; margin: 12mm 17mm; }
 @media print {
-  body { background: white; font-size: 10pt; line-height: 1.26; }
+  body { background: white; font-size: 9.8pt; line-height: 1.22; }
   main { margin: 0; padding: 0; width: auto; box-shadow: none; }
   header { margin-bottom: 13px; }
   h1 { font-size: 27pt; }
@@ -87,9 +87,9 @@ footer { border-top: 1px solid var(--accent); margin-top: 24px; padding-top: 5px
   .contact, .controls, .date, footer { font-size: 8pt; }
   .controls { display: none; }
   section { margin-bottom: 11px; }
-  article { margin-bottom: 6px; break-inside: avoid; }
+  article { margin-bottom: 4px; break-inside: avoid; }
   ul { margin-top: 2px; }
-  footer { margin-top: 12px; }
+  footer { margin-top: 8px; }
   #selected-projects { break-before: page; }
 }
   </style>
@@ -130,36 +130,13 @@ footer { border-top: 1px solid var(--accent); margin-top: 24px; padding-top: 5px
           <h3>Artificial Intelligence &amp; Biomedical Informatics Lab (AIBL), Seoul National University</h3>
           <span class="date">Jun. 2026 – Present</span>
         </div>
-        <p class="context">Undergraduate research · Summer 2026 Undergraduate Research Internship · Advisor: Prof. Kyungsu Kim</p>
-      </article>
-      <article>
-        <div class="entry">
-          <h3>Candidate Generation and Evaluation for Latent Reasoning</h3>
-          <span class="date">Nov. 2026 – Present</span>
-        </div>
-        <p class="context">Ongoing research</p>
-        <ul>
-          <li>Investigate how training data composition affects a learned model’s ability to select correct candidates from multiple latent reasoning trajectories for a math problem.</li>
-          <li>Prepared experimental data splits, generated and cached candidate trajectories with a pretrained model, and assembled a sample for manual review of the answer parser.</li>
-        </ul>
-      </article>
-      <article>
-        <div class="entry">
-          <h3>Sparse Autoencoders &amp; Influence Functions</h3>
-          <span class="date">Jun. 2026 – Present</span>
-        </div>
-        <p class="context">Summer internship and follow-up research</p>
-        <ul>
-          <li>Reviewed sparse autoencoders (SAEs) and training data influence estimation during the summer internship and wrote a research report.</li>
-          <li>Ran controlled experiments on synthetic data to examine SAE feature separation under varied covariance and feature correlations. Compared behavior across initializations and against a covariance-based baseline.</li>
-        </ul>
       </article>
     </section>
     <section id="technical-experience" aria-labelledby="technical-experience-heading">
       <h2 id="technical-experience-heading">Technical Experience</h2>
       <dl>
-        <div><dt>Programming and tools</dt><dd>Python, PyTorch, C++, pybind11, Git, Google Colab, LTspice</dd></div>
-        <div><dt>Modeling and evaluation</dt><dd>SAEs, influence functions, Transformers, LoRA, CNNs, AlphaZero/MCTS, multi-seed evaluation</dd></div>
+        <div><dt>Programming and tools</dt><dd>Python, PyTorch, Google Colab, LTspice</dd></div>
+        <div><dt>Modeling and evaluation</dt><dd>SAEs, influence functions, Transformers, LoRA, CNNs, AlphaZero/MCTS</dd></div>
       </dl>
     </section>
     <section id="selected-presentations" aria-labelledby="selected-presentations-heading">
@@ -194,6 +171,47 @@ footer { border-top: 1px solid var(--accent); margin-top: 24px; padding-top: 5px
           <span class="date">Oct. 13, 2026</span>
         </div>
         <p class="context">Medical AI and Medical Software Systems · Paper review</p>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>Optimization, Transformers, and AlphaZero</h3>
+          <span class="date">Sep. 11, 2026</span>
+        </div>
+        <p class="context">TI:um Sprout · Joint talk and poster</p>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>Influence of Data: Measuring the Impact of Training Examples</h3>
+          <span class="date">Fall 2026</span>
+        </div>
+        <p class="context">TI:um regular academic seminar · Compared TracIn, Arnoldi iteration, and GEX</p>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>CNN, NLP, and Transformer Workshops and the AlphaZero Project</h3>
+          <span class="date">Mar. 2026</span>
+        </div>
+        <p class="context">TI:um subgroup activity showcase</p>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>Adversarial Attack with Medical AI</h3>
+          <span class="date">Jan. 18, 2026</span>
+        </div>
+        <p class="context">TI:um academic seminar · Literature review on medical imaging model robustness and an illustrated summary</p>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>Deep Learning Foundations and CNN Practice</h3>
+          <span class="date">Aug. 2025</span>
+        </div>
+        <p class="context">TI:um subgroup activity showcase · Chest X-ray and handwriting classification exercises</p>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>Transformers and the Attention Mechanism</h3>
+        </div>
+        <p class="context">TI:um × GLEAP academic exchange talk</p>
       </article>
     </section>
     <section id="selected-projects" aria-labelledby="selected-projects-heading">
@@ -258,13 +276,53 @@ footer { border-top: 1px solid var(--accent); margin-top: 24px; padding-top: 5px
         </ul>
       </article>
     </section>
+    <section id="competitions" aria-labelledby="competitions-heading">
+      <h2 id="competitions-heading">Competitions</h2>
+      <article>
+        <div class="entry">
+          <h3><a href="https://eng.snu.ac.kr/communication/notice/notice?bbsidx=8191&amp;md=v">SNU AI Challenge 2026</a></h3>
+          <span class="date">Jul. 2026</span>
+        </div>
+        <p class="context">SNU Graduate School of Data Science · Participant</p>
+        <ul>
+          <li>Built a Qwen2.5-VL pipeline with QLoRA training and inference to recover the order of shuffled scenes from text clues, and generated a submission file for the preliminary round.</li>
+        </ul>
+      </article>
+      <article>
+        <div class="entry">
+          <h3><a href="https://www.snu.ac.kr/snunow/events?bbsidx=158724&amp;md=v">MailPick — Personalized AI Email Management</a></h3>
+          <span class="date">Oct. 2025</span>
+        </div>
+        <p class="context">Inaugural SNU Generative AI Competition · Team Beta lead and designer</p>
+        <ul>
+          <li>Led product planning and prototyping for email prioritization, summary alerts, keyword categorization, and calendar integration, informed by a survey of 51 SNU community members.</li>
+        </ul>
+      </article>
+    </section>
     <section id="academic-activities-service" aria-labelledby="academic-activities-service-heading">
       <h2 id="academic-activities-service-heading">Academic Activities &amp; Service</h2>
       <article>
         <div class="entry">
           <h3>Vice President, TI:um (2nd Cohort)</h3>
         </div>
-        <p class="context">Student-led academic community, SNU School of Transdisciplinary Innovations · Hosted a subgroup development roundtable</p>
+        <p class="context">Student-led academic community, SNU School of Transdisciplinary Innovations</p>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>Host, Development Program Roundtable</h3>
+          <span class="date">Aug. 2025 – Present</span>
+        </div>
+        <p class="context">TI:um AI and software development subgroup</p>
+        <ul>
+          <li>Organize AI study sessions, hands-on PyTorch workshops, and team projects. Led a session on ML and DL fundamentals with PyTorch, and coordinated study of CNNs, NLP, and optimization alongside the AlphaZero project.</li>
+        </ul>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>Participant, Northeast Asia Student Round Table (SRT)</h3>
+          <span class="date">Aug. 11–20, 2026</span>
+        </div>
+        <p class="context">Summer Leadership Conference · Hosted by National Chengchi University, Taiwan · Student-led academic and cultural exchange</p>
       </article>
       <article>
         <div class="entry">
@@ -282,9 +340,9 @@ footer { border-top: 1px solid var(--accent); margin-top: 24px; padding-top: 5px
     <section id="relevant-coursework" aria-labelledby="relevant-coursework-heading">
       <h2 id="relevant-coursework-heading">Relevant Coursework</h2>
       <dl>
-        <div><dt>Fall 2026</dt><dd>Mathematical Foundations of Deep Learning, Medical AI and Medical Software Systems, Advanced Medical Devices and Innovative Therapeutic Technologies, Introduction to Probability, The World of Uncertainty and Statistics, Data Structures and Algorithms</dd></div>
-        <div><dt>Spring 2026</dt><dd>Introduction to Data Science, Data Mining and Machine Learning, Basic Circuit Theory and Laboratory</dd></div>
-        <div><dt>Selected topics</dt><dd>Spline approximation, optimization, Transformers, GANs, normalizing flows, autoencoders, diffusion models, and medical image segmentation and translation</dd></div>
+        <div><dt>Fall 2026</dt><dd>Mathematical Foundations of Deep Learning, Medical AI and Medical Software Systems, Advanced Medical Devices and Innovative Therapeutic Technologies, Understanding the Human Body for Digital Healthcare Majors, Introduction to Probability, The World of Uncertainty and Statistics, Data Structures and Algorithms</dd></div>
+        <div><dt>Spring 2026</dt><dd>Introduction to Data Science, Data Mining and Machine Learning, Engineering Mathematics I, Basic Circuit Theory and Laboratory</dd></div>
+        <div><dt>Winter Session 2025–26</dt><dd>Linear Algebra</dd></div>
       </dl>
     </section>
     <footer>Updated December 2026</footer>
