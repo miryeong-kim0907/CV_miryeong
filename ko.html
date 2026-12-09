@@ -56,8 +56,14 @@ h3, p, li, dd, .contact a { overflow-wrap: anywhere; }
   font-size: 0.9rem;
 }
 .contact { margin-top: 10px; }
-.last-updated { margin-bottom: 4px; color: var(--text-color); font-size: 0.85rem; }
-.controls { margin-top: 8px; }
+.last-updated, .controls { font-size: 0.85rem; }
+.last-updated { color: var(--text-color); }
+.last-updated time {
+  margin-inline-start: 8px;
+  padding-inline-start: 8px;
+  border-inline-start: 1px solid #94a3b8;
+}
+.controls { margin: 4px 0 12px; }
 .contact a, .controls a { text-decoration: none; }
 .contact a:hover, .controls a:hover { text-decoration: underline; }
 button {
@@ -105,11 +111,18 @@ li { margin-bottom: 5px; }
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: baseline;
-  gap: 8px 16px;
+  column-gap: 24px;
+  margin-top: 5px;
   font-size: 0.85em;
   line-height: 1.45;
 }
-.entry-details .date { text-align: right; }
+.entry-details .date {
+  color: #475569;
+  font-size: inherit;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
 dl > div + div { margin-top: 4px; }
 dt { display: inline; font-weight: bold; color: var(--secondary-color); }
 dd { display: inline; margin: 0 0 0 0.45em; }
@@ -141,6 +154,7 @@ dd { display: inline; margin: 0 0 0 0.45em; }
   .skills-grid { grid-template-columns: 1fr; gap: 10px; }
   .entry { flex-direction: column; gap: 0; }
   .date { font-size: 0.85em; }
+  .entry-details { column-gap: 16px; }
 }
 @page { size: A4; margin: 11mm 16mm; }
 @media print {
@@ -167,7 +181,7 @@ dd { display: inline; margin: 0 0 0 0.45em; }
   li { margin-bottom: 2px; }
   .compact-list li { margin: 0; break-inside: avoid; }
   .compact-list li + li { margin-top: 3px; }
-  .entry-details { font-size: 8pt; line-height: inherit; }
+  .entry-details { margin-top: 2px; font-size: 8pt; line-height: inherit; }
   #selected-projects { break-before: page; }
   .skills-grid { display: block; }
   .skills-grid > div + div { margin-top: 3px; }
@@ -195,7 +209,11 @@ dd { display: inline; margin: 0 0 0 0.45em; }
 <body>
   <main>
     <header>
-      <p class="last-updated">최종 수정 <time datetime="2026-12">2026년 12월</time></p>
+      <p class="last-updated"><span>최종 수정</span><time datetime="2026-12-09">2026년 12월 9일</time></p>
+      <nav class="controls" aria-label="CV 언어 및 인쇄">
+        <a href="index.html" hreflang="en" lang="en">English</a>
+        <button type="button" id="print-cv">인쇄 / PDF로 저장</button>
+      </nav>
       <h1>김미령 (Miryeong Kim)</h1>
       <p>서울대학교 첨단융합학부 · 디지털헬스케어 전공</p>
       <div class="contact">
@@ -203,10 +221,6 @@ dd { display: inline; margin: 0 0 0 0.45em; }
         <a href="https://www.linkedin.com/in/미령-김-54257036a">LinkedIn</a>
         <a href="https://github.com/miryeong-kim0907">GitHub</a>
       </div>
-      <nav class="controls" aria-label="CV 언어 및 인쇄">
-        <a href="index.html" hreflang="en" lang="en">English</a>
-        <button type="button" id="print-cv">인쇄 / PDF로 저장</button>
-      </nav>
     </header>
     <section id="research-interests" aria-labelledby="research-interests-heading">
       <h2 id="research-interests-heading">Research Interests</h2>
@@ -226,10 +240,10 @@ dd { display: inline; margin: 0 0 0 0.45em; }
       <h2 id="research-experience-heading">Research Experience</h2>
       <article>
         <div class="entry">
-          <h3>Artificial Intelligence &amp; Biomedical Informatics Lab (AIBL), 서울대학교</h3>
+          <h3>Artificial Intelligence &amp; Biomedical Informatics Lab (AIBL)</h3>
           <span class="date">2026.06 – 현재</span>
         </div>
-        <p class="context">지도교수: 김경수 교수</p>
+        <p class="context">서울대학교 · 지도교수: 김경수 교수</p>
       </article>
     </section>
     <section id="technical-experience" aria-labelledby="technical-experience-heading">
