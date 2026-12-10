@@ -180,7 +180,7 @@ dd { display: inline; margin: 0 0 0 0.45em; }
   .compact-list li { margin: 0; break-inside: avoid; }
   .compact-list li + li { margin-top: 3px; }
   .entry-details { margin-top: 2px; font-size: 8pt; line-height: inherit; }
-  #selected-projects { break-before: page; }
+  #selected-presentations { break-before: page; }
   .skills-grid { display: block; }
   .skills-grid > div + div { margin-top: 3px; }
   .skills-grid dt, .skills-grid dd, .tag, .skill-separator { display: inline; }
@@ -207,7 +207,7 @@ dd { display: inline; margin: 0 0 0 0.45em; }
 <body>
   <main>
     <header>
-      <p class="last-updated"><span>Last updated</span><time datetime="2026-12-09">December 9, 2026</time></p>
+      <p class="last-updated"><span>Last updated</span><time datetime="2026-12-10">December 10, 2026</time></p>
       <nav class="controls" aria-label="CV language and printing">
         <a href="ko.html" hreflang="ko" lang="ko">한국어</a>
         <button type="button" id="print-cv">Print / Save as PDF</button>
@@ -250,6 +250,75 @@ dd { display: inline; margin: 0 0 0 0.45em; }
         <div><dt>Programming and tools</dt><dd><span class="tag">Python</span><span class="skill-separator">, </span><span class="tag">PyTorch</span><span class="skill-separator">, </span><span class="tag">Google Colab</span><span class="skill-separator">, </span><span class="tag">LTspice</span></dd></div>
         <div><dt>Modeling and evaluation</dt><dd><span class="tag">SAEs</span><span class="skill-separator">, </span><span class="tag">Influence Functions</span><span class="skill-separator">, </span><span class="tag">Transformers</span><span class="skill-separator">, </span><span class="tag">LoRA</span><span class="skill-separator">, </span><span class="tag">CNNs</span><span class="skill-separator">, </span><span class="tag">AlphaZero/MCTS</span></dd></div>
       </dl>
+    </section>
+    <section id="academic-activities-service" aria-labelledby="academic-activities-service-heading">
+      <h2 id="academic-activities-service-heading">Academic Activities &amp; Service</h2>
+      <article>
+        <div class="entry">
+          <h3>Vice President, TI:um (2nd Administration)</h3>
+          <span class="date">Mar. 2026 – Present</span>
+        </div>
+        <p class="context">Student-led academic community, SNU School of Transdisciplinary Innovations</p>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>Host, Development Program Roundtable</h3>
+          <span class="date">Aug. 2025 – Present</span>
+        </div>
+        <p class="context">TI:um AI and software development subgroup</p>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>Northeast Asia Student Round Table (SRT)</h3>
+          <span class="date">Aug. 2026</span>
+        </div>
+        <p class="context">Summer Leadership Conference · Student-led academic and cultural exchange</p>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>SNU AI.MED Interdisciplinary Training Program</h3>
+          <span class="date">2026</span>
+        </div>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>Captaincy Team, FOS Boxing Club, Seoul National University</h3>
+          <span class="date">2026</span>
+        </div>
+      </article>
+    </section>
+    <section id="selected-projects" aria-labelledby="selected-projects-heading">
+      <h2 id="selected-projects-heading">Selected Projects</h2>
+      <ul class="compact-list">
+        <li>
+          <cite>Kolmogorov–Arnold Networks vs. MLPs on MNIST</cite>
+          <div class="entry-details">
+            <span>— PyTorch comparison for Mathematical Foundations of Deep Learning</span>
+            <span class="date">Dec. 2026</span>
+          </div>
+        </li>
+        <li>
+          <cite>AlphaZero-based Quoridor AI</cite>
+          <div class="entry-details">
+            <span>— Team project implementing the game environment, MCTS tree search, and AlphaZero reinforcement learning</span>
+            <span class="date">Jan. – Feb. 2026</span>
+          </div>
+        </li>
+        <li>
+          <cite>Personal Persona Chatbot Fine-tuning</cite>
+          <div class="entry-details">
+            <span>— Qwen2-1.5B with LoRA</span>
+            <span class="date">Dec. 2025</span>
+          </div>
+        </li>
+        <li>
+          <cite>CNN for Chest X-ray Classification</cite>
+          <div class="entry-details">
+            <span>— Medical imaging practice</span>
+            <span class="date">Aug. 2025</span>
+          </div>
+        </li>
+      </ul>
     </section>
     <section id="selected-presentations" aria-labelledby="selected-presentations-heading">
       <h2 id="selected-presentations-heading">Selected Presentations</h2>
@@ -325,75 +394,6 @@ dd { display: inline; margin: 0 0 0 0.45em; }
           </div>
         </li>
       </ul>
-    </section>
-    <section id="selected-projects" aria-labelledby="selected-projects-heading">
-      <h2 id="selected-projects-heading">Selected Projects</h2>
-      <ul class="compact-list">
-        <li>
-          <cite>Kolmogorov–Arnold Networks vs. MLPs on MNIST</cite>
-          <div class="entry-details">
-            <span>— PyTorch comparison for Mathematical Foundations of Deep Learning</span>
-            <span class="date">Dec. 2026</span>
-          </div>
-        </li>
-        <li>
-          <cite>AlphaZero-based Quoridor AI</cite>
-          <div class="entry-details">
-            <span>— Team project implementing the game environment, MCTS tree search, and AlphaZero reinforcement learning</span>
-            <span class="date">Jan. – Feb. 2026</span>
-          </div>
-        </li>
-        <li>
-          <cite>Personal Persona Chatbot Fine-tuning</cite>
-          <div class="entry-details">
-            <span>— Qwen2-1.5B with LoRA</span>
-            <span class="date">Dec. 2025</span>
-          </div>
-        </li>
-        <li>
-          <cite>CNN for Chest X-ray Classification</cite>
-          <div class="entry-details">
-            <span>— Medical imaging practice</span>
-            <span class="date">Aug. 2025</span>
-          </div>
-        </li>
-      </ul>
-    </section>
-    <section id="academic-activities-service" aria-labelledby="academic-activities-service-heading">
-      <h2 id="academic-activities-service-heading">Academic Activities &amp; Service</h2>
-      <article>
-        <div class="entry">
-          <h3>Vice President, TI:um (2nd Administration)</h3>
-          <span class="date">Mar. 2026 – Present</span>
-        </div>
-        <p class="context">Student-led academic community, SNU School of Transdisciplinary Innovations</p>
-      </article>
-      <article>
-        <div class="entry">
-          <h3>Host, Development Program Roundtable</h3>
-          <span class="date">Aug. 2025 – Present</span>
-        </div>
-        <p class="context">TI:um AI and software development subgroup</p>
-      </article>
-      <article>
-        <div class="entry">
-          <h3>Northeast Asia Student Round Table (SRT)</h3>
-          <span class="date">Aug. 2026</span>
-        </div>
-        <p class="context">Summer Leadership Conference · Student-led academic and cultural exchange</p>
-      </article>
-      <article>
-        <div class="entry">
-          <h3>SNU AI.MED Interdisciplinary Training Program</h3>
-          <span class="date">2026</span>
-        </div>
-      </article>
-      <article>
-        <div class="entry">
-          <h3>Captaincy Team, FOS Boxing Club, Seoul National University</h3>
-          <span class="date">2026</span>
-        </div>
-      </article>
     </section>
     <section id="relevant-coursework" aria-labelledby="relevant-coursework-heading">
       <h2 id="relevant-coursework-heading">Relevant Coursework</h2>

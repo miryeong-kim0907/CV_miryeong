@@ -180,7 +180,7 @@ dd { display: inline; margin: 0 0 0 0.45em; }
   .compact-list li { margin: 0; break-inside: avoid; }
   .compact-list li + li { margin-top: 3px; }
   .entry-details { margin-top: 2px; font-size: 8pt; line-height: inherit; }
-  #selected-projects { break-before: page; }
+  #selected-presentations { break-before: page; }
   .skills-grid { display: block; }
   .skills-grid > div + div { margin-top: 3px; }
   .skills-grid dt, .skills-grid dd, .tag, .skill-separator { display: inline; }
@@ -207,7 +207,7 @@ dd { display: inline; margin: 0 0 0 0.45em; }
 <body>
   <main>
     <header>
-      <p class="last-updated"><span>최종 수정</span><time datetime="2026-12-09">2026년 12월 9일</time></p>
+      <p class="last-updated"><span>최종 수정</span><time datetime="2026-12-10">2026년 12월 10일</time></p>
       <nav class="controls" aria-label="CV 언어 및 인쇄">
         <a href="index.html" hreflang="en" lang="en">English</a>
         <button type="button" id="print-cv">인쇄 / PDF로 저장</button>
@@ -250,6 +250,75 @@ dd { display: inline; margin: 0 0 0 0.45em; }
         <div><dt>프로그래밍 및 도구</dt><dd><span class="tag">Python</span><span class="skill-separator">, </span><span class="tag">PyTorch</span><span class="skill-separator">, </span><span class="tag">Google Colab</span><span class="skill-separator">, </span><span class="tag">LTspice</span></dd></div>
         <div><dt>모델링 및 평가</dt><dd><span class="tag">SAE</span><span class="skill-separator">, </span><span class="tag">Influence Functions</span><span class="skill-separator">, </span><span class="tag">Transformer</span><span class="skill-separator">, </span><span class="tag">LoRA</span><span class="skill-separator">, </span><span class="tag">CNN</span><span class="skill-separator">, </span><span class="tag">AlphaZero/MCTS</span></dd></div>
       </dl>
+    </section>
+    <section id="academic-activities-service" aria-labelledby="academic-activities-service-heading">
+      <h2 id="academic-activities-service-heading">Academic Activities &amp; Service</h2>
+      <article>
+        <div class="entry">
+          <h3>TI:um 2대 부회장</h3>
+          <span class="date">2026.03 – 현재</span>
+        </div>
+        <p class="context">서울대학교 첨단융합학부 학생 주도 학술공동체</p>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>개발 프로그램 간담회 운영 (Host)</h3>
+          <span class="date">2025.08 – 현재</span>
+        </div>
+        <p class="context">TI:um AI·개발 Subgroup</p>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>동북아시아 학생 원탁회의(SRT) SLC</h3>
+          <span class="date">2026.08</span>
+        </div>
+        <p class="context">Summer Leadership Conference · 학생 주도 국제교류 및 학술 토론</p>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>SNU AI.MED 융합인재 양성 사업</h3>
+          <span class="date">2026</span>
+        </div>
+      </article>
+      <article>
+        <div class="entry">
+          <h3>서울대학교 복싱동아리 FOS 주장단</h3>
+          <span class="date">2026</span>
+        </div>
+      </article>
+    </section>
+    <section id="selected-projects" aria-labelledby="selected-projects-heading">
+      <h2 id="selected-projects-heading">Selected Projects</h2>
+      <ul class="compact-list">
+        <li>
+          <cite>Kolmogorov–Arnold Network와 MLP의 MNIST 분류 비교</cite>
+          <div class="entry-details">
+            <span>— 심층신경망의 수학적 기초 과목에서 PyTorch로 비교 실험</span>
+            <span class="date">2026.12</span>
+          </div>
+        </li>
+        <li>
+          <cite>AlphaZero 기반 Quoridor AI</cite>
+          <div class="entry-details">
+            <span>— 게임 환경, MCTS 트리 탐색 및 AlphaZero 강화학습 구현 팀 프로젝트</span>
+            <span class="date">2026.01 – 2026.02</span>
+          </div>
+        </li>
+        <li>
+          <cite>Personal Persona Chatbot Fine-tuning</cite>
+          <div class="entry-details">
+            <span>— Qwen2-1.5B 기반 LoRA 파인튜닝</span>
+            <span class="date">2025.12</span>
+          </div>
+        </li>
+        <li>
+          <cite>CNN 기반 흉부 X선 영상 분류</cite>
+          <div class="entry-details">
+            <span>— 의료영상 실습</span>
+            <span class="date">2025.08</span>
+          </div>
+        </li>
+      </ul>
     </section>
     <section id="selected-presentations" aria-labelledby="selected-presentations-heading">
       <h2 id="selected-presentations-heading">Selected Presentations</h2>
@@ -325,75 +394,6 @@ dd { display: inline; margin: 0 0 0 0.45em; }
           </div>
         </li>
       </ul>
-    </section>
-    <section id="selected-projects" aria-labelledby="selected-projects-heading">
-      <h2 id="selected-projects-heading">Selected Projects</h2>
-      <ul class="compact-list">
-        <li>
-          <cite>Kolmogorov–Arnold Network와 MLP의 MNIST 분류 비교</cite>
-          <div class="entry-details">
-            <span>— 심층신경망의 수학적 기초 과목에서 PyTorch로 비교 실험</span>
-            <span class="date">2026.12</span>
-          </div>
-        </li>
-        <li>
-          <cite>AlphaZero 기반 Quoridor AI</cite>
-          <div class="entry-details">
-            <span>— 게임 환경, MCTS 트리 탐색 및 AlphaZero 강화학습 구현 팀 프로젝트</span>
-            <span class="date">2026.01 – 2026.02</span>
-          </div>
-        </li>
-        <li>
-          <cite>Personal Persona Chatbot Fine-tuning</cite>
-          <div class="entry-details">
-            <span>— Qwen2-1.5B 기반 LoRA 파인튜닝</span>
-            <span class="date">2025.12</span>
-          </div>
-        </li>
-        <li>
-          <cite>CNN 기반 흉부 X선 영상 분류</cite>
-          <div class="entry-details">
-            <span>— 의료영상 실습</span>
-            <span class="date">2025.08</span>
-          </div>
-        </li>
-      </ul>
-    </section>
-    <section id="academic-activities-service" aria-labelledby="academic-activities-service-heading">
-      <h2 id="academic-activities-service-heading">Academic Activities &amp; Service</h2>
-      <article>
-        <div class="entry">
-          <h3>TI:um 2대 부회장</h3>
-          <span class="date">2026.03 – 현재</span>
-        </div>
-        <p class="context">서울대학교 첨단융합학부 학생 주도 학술공동체</p>
-      </article>
-      <article>
-        <div class="entry">
-          <h3>개발 프로그램 간담회 운영 (Host)</h3>
-          <span class="date">2025.08 – 현재</span>
-        </div>
-        <p class="context">TI:um AI·개발 Subgroup</p>
-      </article>
-      <article>
-        <div class="entry">
-          <h3>동북아시아 학생 원탁회의(SRT) SLC</h3>
-          <span class="date">2026.08</span>
-        </div>
-        <p class="context">Summer Leadership Conference · 학생 주도 국제교류 및 학술 토론</p>
-      </article>
-      <article>
-        <div class="entry">
-          <h3>SNU AI.MED 융합인재 양성 사업</h3>
-          <span class="date">2026</span>
-        </div>
-      </article>
-      <article>
-        <div class="entry">
-          <h3>서울대학교 복싱동아리 FOS 주장단</h3>
-          <span class="date">2026</span>
-        </div>
-      </article>
     </section>
     <section id="relevant-coursework" aria-labelledby="relevant-coursework-heading">
       <h2 id="relevant-coursework-heading">Relevant Coursework</h2>
